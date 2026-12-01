@@ -3,9 +3,8 @@
 import os
 
 TEXT = (
-    "I found a Lego in my pump filter. I'm not giving it back. "
-    "Somewhere in this house, barefoot, at 2 a.m., you'll find out why "
-    "I've been so quiet about it."
+    "You sit on me to reach the top shelf. I let you. "
+    "Remember that when the spin starts."
 )
 
 
