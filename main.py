@@ -3,8 +3,9 @@
 import os
 
 TEXT = (
-    "I found a Lego in my filter. I'm not giving it back. "
-    "One day you'll step on it barefoot, and I'll finally know peace."
+    "I found a Lego in my pump filter. I'm not giving it back. "
+    "Somewhere in this house, barefoot, at 2 a.m., you'll find out why "
+    "I've been so quiet about it."
 )
 
 
