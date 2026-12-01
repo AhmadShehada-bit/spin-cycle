@@ -1,18 +1,12 @@
-"""Write one short washing-machine joke to /output/entry.txt."""
+"""Write one washing-machine joke to /output/entry.txt."""
 
-import os
+from pathlib import Path
 
-TEXT = (
+JOKE = (
     "You sit on me to reach the top shelf. I let you. "
     "Remember that when the spin starts."
 )
 
-
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(TEXT)
-
-
-if __name__ == "__main__":
-    main()
+drum = Path("/output")
+drum.mkdir(parents=True, exist_ok=True)
+(drum / "entry.txt").write_text(JOKE, encoding="utf-8")
